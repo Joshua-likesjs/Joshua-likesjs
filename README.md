@@ -1,4 +1,4 @@
-# Josué Freitas (`FreitasDev`)
+# Josué Freitas (`developer-freitas`)
 
 **Engenharia de Software • Arquitetura Backend & Sistemas Distribuídos • IoT**  
 📍 Manaus, AM — Brasil | 🎓 Técnico em Informática (Fundação Matias Machline)
